@@ -70,7 +70,7 @@ namespace 模糊期末
 
             // 載入箭頭圖
             ArrowImg.Source = new BitmapImage(new Uri(
-                "C:\\Users\\jerry\\source\\repos\\模糊期末\\模糊期末\\images_car.png",
+                "file:///C:/Users/jerry/Documents/GitHub/Fuzzy_final/模糊期末/模糊期末/images_car.png",
                 UriKind.Absolute));
 
             Redraw();
@@ -97,7 +97,7 @@ namespace 模糊期末
             xF = Clamp(xInput, 0, 100);
             yF = 0;
 
-            phiF = WrapPhiToRange(UiToFuzzyPhi(uiAngle));  // ★必做：wrap 到 [-90,270)
+            phiF = WrapPhiToRange(uiAngle);  // wrap 到 [-90,270)
 
             Redraw();
             AddTrailDot(CurrentXPx(), CurrentYPx());
@@ -160,7 +160,7 @@ namespace 模糊期末
 
             //textbox 資訊顯示
             Fuzzy_print_textBox.AppendText(
-                $"xF={xF:F2}, yF={yF:F2}, uiPhi={FuzzyToUiPhi(phiF):F2}, phiF={phiF:F2}, θ={theta:F2}\n");
+                $"xF={xF:F2}, yF={yF:F2}, uiPhi={(phiF):F2}, phiF={phiF:F2}, θ={theta:F2}\n");
             Fuzzy_print_textBox.ScrollToEnd();
 
             if (Math.Abs(xF - TargetXF) <= XTol &&

@@ -1,14 +1,18 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\jerry\\OneDrive\\\u684C\u9762\\git\\Topics\\Fuzzy_final\\\u6A21\u7CCA\u671F\u672B\\",
+  "WorkspaceRootPath": "C:\\Users\\jerry\\Documents\\GitHub\\Fuzzy_final\\\u6A21\u7CCA\u671F\u672B\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8F184E1E-F6D5-489F-B914-3562CDF5837D}|\u6A21\u7CCA\u671F\u672B\\\u6A21\u7CCA\u671F\u672B.csproj|c:\\users\\jerry\\onedrive\\\u684C\u9762\\git\\topics\\fuzzy_final\\\u6A21\u7CCA\u671F\u672B\\\u6A21\u7CCA\u671F\u672B\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8F184E1E-F6D5-489F-B914-3562CDF5837D}|\u6A21\u7CCA\u671F\u672B\\\u6A21\u7CCA\u671F\u672B.csproj|c:\\users\\jerry\\documents\\github\\fuzzy_final\\\u6A21\u7CCA\u671F\u672B\\\u6A21\u7CCA\u671F\u672B\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8F184E1E-F6D5-489F-B914-3562CDF5837D}|\u6A21\u7CCA\u671F\u672B\\\u6A21\u7CCA\u671F\u672B.csproj|solutionrelative:\u6A21\u7CCA\u671F\u672B\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8F184E1E-F6D5-489F-B914-3562CDF5837D}|\u6A21\u7CCA\u671F\u672B\\\u6A21\u7CCA\u671F\u672B.csproj|c:\\users\\jerry\\onedrive\\\u684C\u9762\\git\\topics\\fuzzy_final\\\u6A21\u7CCA\u671F\u672B\\\u6A21\u7CCA\u671F\u672B\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{8F184E1E-F6D5-489F-B914-3562CDF5837D}|\u6A21\u7CCA\u671F\u672B\\\u6A21\u7CCA\u671F\u672B.csproj|c:\\users\\jerry\\documents\\github\\fuzzy_final\\\u6A21\u7CCA\u671F\u672B\\\u6A21\u7CCA\u671F\u672B\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{8F184E1E-F6D5-489F-B914-3562CDF5837D}|\u6A21\u7CCA\u671F\u672B\\\u6A21\u7CCA\u671F\u672B.csproj|solutionrelative:\u6A21\u7CCA\u671F\u672B\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F184E1E-F6D5-489F-B914-3562CDF5837D}|\u6A21\u7CCA\u671F\u672B\\\u6A21\u7CCA\u671F\u672B.csproj|c:\\users\\jerry\\documents\\github\\fuzzy_final\\\u6A21\u7CCA\u671F\u672B\\\u6A21\u7CCA\u671F\u672B\\images_car.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{8F184E1E-F6D5-489F-B914-3562CDF5837D}|\u6A21\u7CCA\u671F\u672B\\\u6A21\u7CCA\u671F\u672B.csproj|solutionrelative:\u6A21\u7CCA\u671F\u672B\\images_car.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,49 +22,44 @@
       "DocumentGroups": [
         {
           "DockedWidth": 1061,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "images_car.png",
+              "DocumentMoniker": "C:\\Users\\jerry\\Documents\\GitHub\\Fuzzy_final\\\u6A21\u7CCA\u671F\u672B\\\u6A21\u7CCA\u671F\u672B\\images_car.png",
+              "RelativeDocumentMoniker": "\u6A21\u7CCA\u671F\u672B\\images_car.png",
+              "ToolTip": "C:\\Users\\jerry\\Documents\\GitHub\\Fuzzy_final\\\u6A21\u7CCA\u671F\u672B\\\u6A21\u7CCA\u671F\u672B\\images_car.png",
+              "RelativeToolTip": "\u6A21\u7CCA\u671F\u672B\\images_car.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-01-04T08:16:18.858Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\jerry\\OneDrive\\\u684C\u9762\\git\\Topics\\Fuzzy_final\\\u6A21\u7CCA\u671F\u672B\\\u6A21\u7CCA\u671F\u672B\\MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\jerry\\Documents\\GitHub\\Fuzzy_final\\\u6A21\u7CCA\u671F\u672B\\\u6A21\u7CCA\u671F\u672B\\MainWindow.xaml",
               "RelativeDocumentMoniker": "\u6A21\u7CCA\u671F\u672B\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\jerry\\OneDrive\\\u684C\u9762\\git\\Topics\\Fuzzy_final\\\u6A21\u7CCA\u671F\u672B\\\u6A21\u7CCA\u671F\u672B\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\jerry\\Documents\\GitHub\\Fuzzy_final\\\u6A21\u7CCA\u671F\u672B\\\u6A21\u7CCA\u671F\u672B\\MainWindow.xaml",
               "RelativeToolTip": "\u6A21\u7CCA\u671F\u672B\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-12-22T07:53:03.681Z"
+              "WhenOpened": "2025-12-22T07:53:03.681Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\jerry\\OneDrive\\\u684C\u9762\\git\\Topics\\Fuzzy_final\\\u6A21\u7CCA\u671F\u672B\\\u6A21\u7CCA\u671F\u672B\\MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\jerry\\Documents\\GitHub\\Fuzzy_final\\\u6A21\u7CCA\u671F\u672B\\\u6A21\u7CCA\u671F\u672B\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "\u6A21\u7CCA\u671F\u672B\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\jerry\\OneDrive\\\u684C\u9762\\git\\Topics\\Fuzzy_final\\\u6A21\u7CCA\u671F\u672B\\\u6A21\u7CCA\u671F\u672B\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\jerry\\Documents\\GitHub\\Fuzzy_final\\\u6A21\u7CCA\u671F\u672B\\\u6A21\u7CCA\u671F\u672B\\MainWindow.xaml.cs",
               "RelativeToolTip": "\u6A21\u7CCA\u671F\u672B\\MainWindow.xaml.cs",
-              "ViewState": "AQIAAA0AAAAAAAAAAAAowCEAAAAqAAAA",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAAwLYAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-22T07:52:53.17Z",
               "EditorCaption": ""
-            }
-          ]
-        },
-        {
-          "DockedWidth": 1061,
-          "SelectedChildIndex": -1,
-          "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{a0c5197d-0ac7-4b63-97cd-8872a789d233}"
             }
           ]
         }

@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\jerry\\OneDrive\\桌面\\git\\Topics\\Fuzzy_final\\模糊期末\\模糊期末\\模糊期末.csproj",
+      "projectUniqueName": "C:\\Users\\jerry\\Documents\\GitHub\\Fuzzy_final\\模糊期末\\模糊期末\\模糊期末.csproj",
       "projectName": "模糊期末",
-      "projectPath": "C:\\Users\\jerry\\OneDrive\\桌面\\git\\Topics\\Fuzzy_final\\模糊期末\\模糊期末\\模糊期末.csproj",
+      "projectPath": "C:\\Users\\jerry\\Documents\\GitHub\\Fuzzy_final\\模糊期末\\模糊期末\\模糊期末.csproj",
       "packagesPath": "C:\\Users\\jerry\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\jerry\\OneDrive\\桌面\\git\\Topics\\Fuzzy_final\\模糊期末\\模糊期末\\obj\\",
+      "outputPath": "C:\\Users\\jerry\\Documents\\GitHub\\Fuzzy_final\\模糊期末\\模糊期末\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -51,7 +51,8 @@
         "enableAudit": "true",
         "auditLevel": "low",
         "auditMode": "direct"
-      }
+      },
+      "SdkAnalysisLevel": "9.0.300"
     },
     "frameworks": {
       "net8.0-windows7.0": {
@@ -75,7 +76,7 @@
             "privateAssets": "none"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.303/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
